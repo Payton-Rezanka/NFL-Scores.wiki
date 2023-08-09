@@ -1,1 +1,5 @@
+# Total Points by Year
 In the first task that I worked on, my objective was to pull the scores from each NFL season (by year) and visualize it to see what year had the most points. How I went about doing so was to first create a smaller dataset from the original data with the variables that I wanted to use. From there I grouped together the scores from each game by year. Lastly, I created a scatter plot to represent the data.
+
+# Total Games Played in Wind Condition
+For the second visualization I created a similar output, except instead of collecting the total points recorded in a season I looked at how many games were played in different wind speeds. I pulled only the variables that I was interested, then in descending order I created a list of the amount of games that were played in different WPH. Since there was a drastic drop in the total amount of games played in different wind speeds, I decided to only represent the top 10 results for wind speeds.
